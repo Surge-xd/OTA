@@ -1,0 +1,16 @@
+Synkaeon 17.0 - Initial Official Release
+
+Device: Motorola Edge 40 (lyriq)
+Build version: 1.0
+Build date: December 30, 2026
+Build type: Official GApps
+
+Highlights:
+- Initial official Synkaeon release for Motorola Edge 40.
+- Android 17.
+- GApps included.
+
+Notes:
+- Follow the device-specific installation instructions.
+- Make a backup before installation.
+- Clean flash required if coming from any other rom
