@@ -25,7 +25,6 @@ Recovery images:
 
 Notes:
 ==============================
-- This replacement build has the same embedded build timestamp as the previous January 1 build. Manual installation may be required because the built-in Updater may not recognize it as newer.
 - Coming from another ROM: clean flash required; back up your data before formatting.
 - Google Apps are included. Do not flash a separate GApps package.
 - Report bugs with a log in https://t.me/SynkaeonChat
